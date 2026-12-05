@@ -14,7 +14,7 @@ const sections = [
 
 const projectLinks = {
     github: 'https://github.com/L02-Traidepbk-MobileDev',
-    figma: 'https://www.figma.com/design/9uEJoNMUDG2l35DSSNmpHw/Flip---L02-Traidepbk',
+    figma: 'https://www.figma.com/proto/9uEJoNMUDG2l35DSSNmpHw/Flip---L02-Traidepbk?node-id=471-1879',
     behance: 'https://www.behance.net/gallery/258746423/FLIP-Anonymous-Location-Based-Social-App',
 };
 
