@@ -62,9 +62,13 @@ function Header() {
                 ))}
             </nav>
 
-            <span className="header-status">
-                Coming soon
-            </span>
+            <a
+                href="#download"
+                className="header-status"
+                onClick={closeMenu}
+            >
+                Tải xuống
+            </a>
         </header>
     );
 }

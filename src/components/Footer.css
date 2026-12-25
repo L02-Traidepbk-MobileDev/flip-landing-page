@@ -159,7 +159,7 @@
     overflow-wrap: break-word;
 }
 
-.footer-team ,
+.footer-team,
 .footer-course {
     margin: 8px 0 0;
     color: #6D5764;
@@ -167,6 +167,29 @@
     font-weight: 400;
     line-height: 1.9;
     overflow-wrap: break-word;
+}
+
+.footer-contact {
+    margin: 12px 0 0;
+    color: #620D2A;
+    font-size: 12px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 1.9;
+    overflow-wrap: break-word;
+}
+
+.footer-contact a {
+    color: #E91E63;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+    transition: color 0.2s ease;
+}
+
+.footer-contact a:hover {
+    color: #AD1457;
 }
 
 /* BẢN QUYỀN */
@@ -246,7 +269,8 @@
     .footer-links a,
     .footer-project,
     .footer-team,
-    .footer-course {
+    .footer-course,
+    .footer-contact {
         font-size: 11px;
     }
 
@@ -279,7 +303,8 @@
 @media (prefers-reduced-motion: reduce) {
 
     .footer-socials a,
-    .footer-links a {
+    .footer-links a,
+    .footer-contact a {
         transition: none;
     }
 }

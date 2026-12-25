@@ -7,7 +7,7 @@ import Phone1 from '../assets/images/download/phone1.png';
 import Phone2 from '../assets/images/download/phone2.png';
 import CupidImage from '../assets/images/cupid.png';
 
-const APK_URL: string = '';
+const APK_URL: string = 'https://github.com/L02-Traidepbk-MobileDev/flip/releases/download/v1.0.2/Flip-v1.0.2.apk';
 
 function DownloadSection() {
     const isAvailable = APK_URL.trim().length > 0;
@@ -45,7 +45,7 @@ function DownloadSection() {
                                 <DownloadRoundedIcon
                                     aria-hidden="true"
                                 />
-                                Tải APK cho Android
+                                TẢI NGAY CHO ANDROID
                             </a>
                         ) : (
                             <button
@@ -60,7 +60,7 @@ function DownloadSection() {
 
                         <p className="download-note">
                             {isAvailable
-                                ? 'Bản cài đặt dành cho thiết bị Android'
+                                ? 'Phiên bản dành cho iOS sẽ sớm được ra mắt'
                                 : 'Phiên bản Android đang được phát triển'}
                         </p>
                     </div>

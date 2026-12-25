@@ -173,6 +173,14 @@ function Footer() {
                         <p className="footer-course">
                             Môn học: CO4034 - Mobile Application Development
                         </p>
+
+                        <p className="footer-contact">
+                            Nếu có thắc mắc, xin vui lòng liên hệ{' '}
+                            <a href="mailto:nhi.nguyenngouyen@hcmut.edu.vn">
+                                nhi.nguyenngouyen@hcmut.edu.vn
+                            </a>{' '}
+                            (đại diện nhóm tác giả) để được hỗ trợ.
+                        </p>
                     </div>
                 </div>
 
